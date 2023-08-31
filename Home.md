@@ -21,12 +21,12 @@ WMS must provide an interactive & visual way for administrative employees to …
 
 
 ## Team Roles
-*Jia Cheng - Team Lead
-*Sharaafat - UI/UX Designer
-*Khairin - Frontend Developer
-*Afiq - Backend Developer
-*Igshan - Fullstack Developer
-*Ray Hao - QA Engineer
+* Jia Cheng - Team Lead
+* Sharaafat - UI/UX Designer
+* Khairin - Frontend Developer
+* Afiq - Backend Developer
+* Igshan - Fullstack Developer
+* Ray Hao - QA Engineer
 
 
 
