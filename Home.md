@@ -5,6 +5,20 @@
 
 
 ## Address the problem
+Design a Workload Management System (WMS) to view company’s manpower at any time. 
+* Current & available manpower 
+
+WMS must provide an interactive & visual way for regular employees to … 
+* Visualize job assignments 
+* Visualize working hours worked & assigned 
+* Indicate availability up to one month earlier 
+* Indicate any assigned jobs they cannot fulfil ahead of time 
+
+WMS must provide an interactive & visual way for administrative employees to … 
+* Visualize manpower availability up to one month later 
+* Visualize job assignments 
+* Allocate jobs to employees 
+
 
 ## Team Roles
 ###  Jia Cheng - Team Lead
