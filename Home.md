@@ -2,22 +2,12 @@
 # Welcome to the ICT2101-2201-Train-Services-P2-3 wiki!
 
 ## Introduction of group project
-
+We are tasked to build on a workload management system for a train company. The system will provide an overview of the company's manpower at any time and get more information of the employees availabilities. In addition, it should provide an interactive and visual way for employee to see their job assignment, working hours engaged/assigned, and for employees to inform the system of their availabilities. Employees should able to indicate if they cannot fulfil the job ahead of time. The administrative staff will have the access to visualize the manpower availability at any time up to 1 month. Hence, this system will give overview of the schedule of the employee and allow administrative to make necessary changes to the manpower.
 
 ## Address the problem
-Design a Workload Management System (WMS) to view company’s manpower at any time. 
-* Current & available manpower 
+![SS](https://github.com/Igshanmd/ICT2101-2201-Train-Services-P2-3/assets/60908326/e3f03992-9289-4ed0-a0d9-2e7fb650511e)
 
-WMS must provide an interactive & visual way for regular employees to … 
-* Visualize job assignments 
-* Visualize working hours worked & assigned 
-* Indicate availability up to one month earlier 
-* Indicate any assigned jobs they cannot fulfil ahead of time 
 
-WMS must provide an interactive & visual way for administrative employees to … 
-* Visualize manpower availability up to one month later 
-* Visualize job assignments 
-* Allocate jobs to employees 
 
 
 ## Team Roles
